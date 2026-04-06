@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Truzim | Konforlu Yolculuk</title>
+    <link rel="stylesheet" href="AnaSayfa.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Fırat<span>Truzim</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Anasayfa</a></li>
+                <li><a href="#">Seferler</a></li>
+                <li><a href="#">Biletler</a></li>
+                <li><a href="#">İletişim</a></li>
+            </ul>
+            <button class="login-btn">Giriş Yap</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hayalindeki Yolculuğa Başla</h1>
+            <p>Bir Seyahatten Daha Fazlası</p>
+            
+            <div class="search-box">
+                
+                <div class="input-group">
+                    <label>Kalkış</label>
+                    <input list="sehirler" placeholder="İl seçiniz">
+                </div>
+                <div class="input-group">
+                    <label>Varış</label>
+                    <input list="sehirler" placeholder="İl seçiniz">
+                </div>
+                <div class="input-group">
+                    <label>Tarih</label>
+                    <input type="date">
+                </div>
+                <button class="search-btn">Bilet Bul</button>
+            </div>
+        </div>
+    </section>
+
+    <datalist id="sehirler">
+        <option value="İstanbul">
+        <option value="Ankara">
+        <option value="İzmir">
+        <option value="Antalya">
+        <option value="Bursa">
+        <option value="Eskişehir">
+        <option value="Uşak"></option>
+        <option value="Mersin"></option>
+        <option value="Pamukkale"></option>
+        <option value="Rize"></option>
+        <option value="Samsun"></option>
+        <option value="Balıkkesir"></option>
+        <option value="Trabzon"></option>
+        <option value="Bilecik"></option>
+    </datalist>
+
+    <section class="destinations">
+        <h2>Popüler Seferler</h2>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-info">
+                    <h3>İstanbul - Ankara</h3>
+                    <p>700 TL'den başlayan fiyatlarla</p>
+                    <button class="card-btn">İncele</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-info">
+                    <h3>İzmir - Antalya</h3>
+                    <p>800 TL'den başlayan fiyatlarla</p>
+                    <button class="card-btn">İncele</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-info">
+                    <h3>Denizli - Balıkesir</h3>
+                    <p>600 TL'den başlayan fiyatlarla</p>
+                    <button class="card-btn">İncele</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="city-card ankara">
+            <h2>Ankara</h2>
+        </div>
+
+        <div class="city-card izmir">
+            <h2>İzmir</h2>
+        </div>
+
+        <div class="city-card canakkale">
+            <h2>Çanakkale</h2>
+        </div>
+
+        <div class="city-card antalya">
+            <h2>Antalya</h2>
+        </div>
+
+        <div class="city-card balikesir">
+            <h2>Balıkesir</h2>
+        </div>
+        
+        <div class="city-card pamukkale">
+            <h2>Denizli</h2>
+        </div>
+
+        <div class="city-card nevsehir">
+            <h2>Nevşehir </h2>
+        </div>
+    </div>
+</body>
+</html>
